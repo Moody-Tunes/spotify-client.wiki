@@ -1,0 +1,17 @@
+# Building & Publishing Library
+
+This page outlines the steps for building and publishing the `spotify-client` package. See the [Python packaging documentation](https://packaging.python.org/tutorials/packaging-projects/) for reference. 
+
+TODO: Automate this using Github Actions
+
+## 1. Bump the version number
+
+Increment the version number defined in the setup.py module here: https://github.com/Moody-Tunes/spotify-client/blob/master/setup.py#L8. We follow semantic versioning with MAJOR.MINOR.PATCH numbers indicating the significance of the release. Patch is for small tweaks, minor is for added/deprecated functionality, and major is for breaking changes.
+
+## 2. Build the package
+
+Run `python3 setup.py sdist bdist_wheel` from the project root. This will build the Python archives that will be uploaded to PyPi.
+
+## 3. Upload the package to PyPi
+
+Run `twine upload dist/*` to upload the package archives to PyPi. You will be prompted for a username and password for PyPi. Once done, the newest version of the package should be available from PyPi and can be installed with `pip install spotify-client`.
