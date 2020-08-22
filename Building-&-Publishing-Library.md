@@ -2,20 +2,10 @@
 
 This page outlines the steps for building and publishing the `spotify-client` package. See the [Python packaging documentation](https://packaging.python.org/tutorials/packaging-projects/) for reference. 
 
-TODO: Automate this using Github Actions
-
 ## 1. Bump the version number
 
-Increment the version number defined in the setup.py module here: https://github.com/Moody-Tunes/spotify-client/blob/master/setup.py#L9. We follow semantic versioning with MAJOR.MINOR.PATCH numbers indicating the significance of the release. Patch is for small tweaks, minor is for added/deprecated functionality, and major is for breaking changes.
+Increment the version number defined in the setup.py module here: https://github.com/Moody-Tunes/spotify-client/blob/master/setup.py#L9. We follow semantic versioning with MAJOR.MINOR.PATCH numbers indicating the significance of the release. Patch is for small tweaks, minor is for added/deprecated functionality, and major is for breaking changes. Once the version in setup.py has been incremented, push the change to the master branch.
 
-## 2. Build the package and publish package
+## 2. Tag the release
 
-Run `make build` from the project root. This will build the Python archives that will be uploaded to PyPi.
-
-## 3. Upload the package to PyPi
-
-Run `make upload` to upload the package archives to PyPi. Make sure you have [twine](https://pypi.org/project/twine/) installed before running this command. You will be prompted for a username and password for PyPi. Once done, the newest version of the package should be available from PyPi and can be installed with `pip install spotify-client`.
-
-## 4. Tag the release
-
-Create a new tag in the Github repository for release version. The name of the tag should be `vX.X.X` corresponding to the version number of the package.
+Create a new tag in the Github repository for the release version number. The name of the tag should be `vX.X.X` corresponding to the version number of the package and should be targeted from the master branch. Once the tag has been created, the Github Action to publish the package to PyPi should be automatically kicked off. This action automates the process of building and uploading the package to the PyPi repository.
