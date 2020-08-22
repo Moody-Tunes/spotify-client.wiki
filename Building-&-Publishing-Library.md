@@ -15,3 +15,7 @@ Run `make build` from the project root. This will build the Python archives that
 ## 3. Upload the package to PyPi
 
 Run `make upload` to upload the package archives to PyPi. You will be prompted for a username and password for PyPi. Once done, the newest version of the package should be available from PyPi and can be installed with `pip install spotify-client`.
+
+## 4. Tag the release
+
+Create a new tag in the Github repository for release version. The name of the tag should be `vX.X.X` corresponding to the version number of the package.
