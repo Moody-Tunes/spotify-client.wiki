@@ -14,7 +14,7 @@ Run `make build` from the project root. This will build the Python archives that
 
 ## 3. Upload the package to PyPi
 
-Run `make upload` to upload the package archives to PyPi. You will be prompted for a username and password for PyPi. Once done, the newest version of the package should be available from PyPi and can be installed with `pip install spotify-client`.
+Run `make upload` to upload the package archives to PyPi. Make sure you have [twine](https://pypi.org/project/twine/) installed before running this command. You will be prompted for a username and password for PyPi. Once done, the newest version of the package should be available from PyPi and can be installed with `pip install spotify-client`.
 
 ## 4. Tag the release
 
