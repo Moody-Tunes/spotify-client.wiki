@@ -10,7 +10,7 @@ Increment the version number defined in the setup.py module here: https://github
 
 ## 2. Build the package
 
-Run `python3 setup.py sdist bdist_wheel` from the project root. This will build the Python archives that will be uploaded to PyPi.
+Run `python setup.py sdist bdist_wheel` from the project root. This will build the Python archives that will be uploaded to PyPi.
 
 ## 3. Upload the package to PyPi
 
