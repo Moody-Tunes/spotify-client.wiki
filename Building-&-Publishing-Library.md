@@ -6,7 +6,7 @@ TODO: Automate this using Github Actions
 
 ## 1. Bump the version number
 
-Increment the version number defined in the setup.py module here: https://github.com/Moody-Tunes/spotify-client/blob/master/setup.py#L8. We follow semantic versioning with MAJOR.MINOR.PATCH numbers indicating the significance of the release. Patch is for small tweaks, minor is for added/deprecated functionality, and major is for breaking changes.
+Increment the version number defined in the setup.py module here: https://github.com/Moody-Tunes/spotify-client/blob/master/setup.py#L9. We follow semantic versioning with MAJOR.MINOR.PATCH numbers indicating the significance of the release. Patch is for small tweaks, minor is for added/deprecated functionality, and major is for breaking changes.
 
 ## 2. Build the package and publish package
 
