@@ -4,7 +4,7 @@ This page outlines the steps for building and publishing the `spotify-client` pa
 
 ## 1. Bump the version number
 
-Increment the version number in our [VERSION](https://github.com/Moody-Tunes/spotify-client/blob/master/VERSION) file. We follow semantic versioning with MAJOR.MINOR.PATCH numbers indicating the significance of the release. Patch is for small tweaks, minor is for added/deprecated functionality, and major is for breaking changes. Once the version in has been incremented, push the change to the master branch.
+Increment the version number in our [VERSION](https://github.com/Moody-Tunes/spotify-client/blob/master/VERSION) file. We follow semantic versioning with MAJOR.MINOR.PATCH numbers indicating the significance of the release. Patch is for small tweaks, minor is for added/deprecated functionality, and major is for breaking changes. Once the version has been incremented, push the change to the master branch.
 
 ## 2. Tag the release
 
